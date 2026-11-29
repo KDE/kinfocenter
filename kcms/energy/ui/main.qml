@@ -117,6 +117,13 @@ KCM.SimpleKCM {
         return value > 0 ? Number(value) : "";
     }
 
+    function detailValue(source: string, format: var): string {
+        // Battery properties are lower-cased. Otherwise get the "currentX" property from root.
+        const isBatteryProperty = source[0] === source[0].toLowerCase();
+        const value = isBatteryProperty ? root.currentBattery?.[source] : root[`current${source}`];
+        return value ? String(format(value) ?? "") : "";
+    }
+
     implicitWidth: Kirigami.Units.gridUnit * 30
     implicitHeight: !!currentBattery ? Kirigami.Units.gridUnit * 30 : Kirigami.Units.gridUnit * 12
 
@@ -386,64 +393,50 @@ KCM.SimpleKCM {
             }
         }
 
-        Repeater {
-            id: titleRepeater
-            property list<Kirigami.FormLayout> layouts
+        Kirigami.Form {
+            Layout.fillWidth: true
             visible: !!root.currentBattery
 
-            model: root.details
+            Repeater {
+                model: root.details
 
-            delegate: Kirigami.FormLayout {
-                id: currentLayout
+                delegate: Kirigami.FormGroup {
+                    id: group
 
-                required property string title
-                required property list<var> info
+                    required property var modelData
 
-                Component.onCompleted: {
-                    // ensure that all visible FormLayout share the same set of twinFormLayouts
-                    titleRepeater.layouts.push(currentLayout);
-                    for (let i = 0, length = titleRepeater.layouts.length; i < length; ++i) {
-                        titleRepeater.layouts[i].twinFormLayouts = titleRepeater.layouts;
-                    }
-                }
+                    title: modelData.title
+                    visible: modelData.info.some(detail => root.detailValue(detail.source, detail.format).length > 0)
 
-                Kirigami.Heading {
-                    text: currentLayout.title
-                    textFormat: Text.PlainText
-                    Kirigami.FormData.isSection: true
-                    level: 2
-                    // HACK hide section header if all labels are invisible
-                    visible:  [...Array(detailsRepeater.count).keys()].some(i => detailsRepeater.itemAt(i)?.visible ?? false)
-                }
+                    Repeater {
+                        model: group.modelData.info
 
-                Repeater {
-                    id: detailsRepeater
-                    model: currentLayout.info || []
-                    delegate: Kirigami.SelectableLabel {
-                        id: valueLabel
+                        delegate: Kirigami.FormEntry {
+                            id: entry
 
-                        required property string label
-                        required property string source
-                        required property var format  // A formatter function
+                            required property string label
+                            required property string source
+                            required property var format
 
-                        visible: text.length > 0
-                        Layout.fillWidth: true
+                            title: i18n("%1:", entry.label)
+                            visible: valueLabel.text.length > 0
 
-                        Keys.onPressed: event => {
-                            if (event.matches(StandardKey.Copy)) {
-                                valueLabel.copy();
-                                event.accepted = true;
+                            contentItem: Kirigami.SelectableLabel {
+                                id: valueLabel
+
+                                Layout.fillWidth: true
+                                text: root.detailValue(entry.source, entry.format)
+                                textFormat: Text.PlainText
+                                wrapMode: TextEdit.Wrap
+
+                                Keys.onPressed: event => {
+                                    if (event.matches(StandardKey.Copy)) {
+                                        valueLabel.copy();
+                                        event.accepted = true;
+                                    }
+                                }
                             }
                         }
-
-                        Kirigami.FormData.label: i18n("%1:", valueLabel.label)
-                        text: {
-                            // Battery properties are lower-cased. Otherwise get the "currentX" property from root
-                            const isBatteryProperty = (valueLabel.source[0] == valueLabel.source[0].toLowerCase())
-                            const value = isBatteryProperty ? root.currentBattery?.[valueLabel.source] : root[`current${valueLabel.source}`]
-                            return value ? valueLabel.format(value) : ""
-                        }
-                        textFormat: Text.PlainText
                     }
                 }
             }
