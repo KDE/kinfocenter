@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_energyinfo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:55+0000\n"
+"POT-Creation-Date: 2026-11-29 16:11+0000\n"
 "PO-Revision-Date: 2023-11-11 15:57+0100\n"
 "Last-Translator: Matej Mrenica <matejm98mthw@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -22,7 +22,7 @@ msgctxt "@info:status"
 msgid "No history information for this time span"
 msgstr "Žiadne informácie o histórii za toto obdobie"
 
-#: ui/main.qml:31 ui/main.qml:243
+#: ui/main.qml:31 ui/main.qml:250
 #, kde-format
 msgid "Battery"
 msgstr "Batéria"
@@ -219,167 +219,167 @@ msgstr "Nikel metal hydridová"
 msgid "Unknown technology"
 msgstr "Neznáma technológia"
 
-#: ui/main.qml:127
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:status"
 msgid "No energy information available on this system"
 msgstr "O tomto systéme nie sú k dispozícii žiadne informácie o energii"
 
-#: ui/main.qml:228
+#: ui/main.qml:235
 #, kde-format
 msgid "PDA Battery"
 msgstr "PDA batéria"
 
-#: ui/main.qml:229
+#: ui/main.qml:236
 #, kde-format
 msgid "UPS Battery"
 msgstr "UPS batéria"
 
-#: ui/main.qml:230
+#: ui/main.qml:237
 #, kde-format
 msgid "Internal Battery"
 msgstr "Vnútorná batéria"
 
-#: ui/main.qml:231
+#: ui/main.qml:238
 #, kde-format
 msgid "Mouse Battery"
 msgstr "Batéria myši"
 
-#: ui/main.qml:232
+#: ui/main.qml:239
 #, kde-format
 msgid "Keyboard Battery"
 msgstr "Batéria klávesnice"
 
-#: ui/main.qml:233
+#: ui/main.qml:240
 #, kde-format
 msgid "Keyboard/Mouse Battery"
 msgstr "Batéria klávesnice/myši"
 
-#: ui/main.qml:234
+#: ui/main.qml:241
 #, kde-format
 msgid "Camera Battery"
 msgstr "Batéria fotoaparátu"
 
-#: ui/main.qml:235
+#: ui/main.qml:242
 #, kde-format
 msgid "Phone Battery"
 msgstr "Batéria telefónu"
 
-#: ui/main.qml:236
+#: ui/main.qml:243
 #, kde-format
 msgid "Monitor Battery"
 msgstr "Batéria monitora"
 
-#: ui/main.qml:237
+#: ui/main.qml:244
 #, kde-format
 msgid "Gaming Input Battery"
 msgstr "Batéria herného vstupu"
 
-#: ui/main.qml:238
+#: ui/main.qml:245
 #, kde-format
 msgid "Bluetooth Battery"
 msgstr "Batéria bluetooth"
 
-#: ui/main.qml:239
+#: ui/main.qml:246
 #, kde-format
 msgid "Tablet Battery"
 msgstr "Batéria tabletu"
 
-#: ui/main.qml:240
+#: ui/main.qml:247
 #, kde-format
 msgid "Headphone Battery"
 msgstr "Batéria slúchadiel"
 
-#: ui/main.qml:241
+#: ui/main.qml:248
 #, kde-format
 msgid "Headset Battery"
 msgstr "Batéria headsetu"
 
-#: ui/main.qml:242
+#: ui/main.qml:249
 #, kde-format
 msgid "Touchpad Battery"
 msgstr "Batéria touchpadu"
 
-#: ui/main.qml:273
+#: ui/main.qml:280
 #, kde-format
 msgctxt "Battery charge percentage"
 msgid "%1% (Charging)"
 msgstr "%1% (Nabíja sa)"
 
-#: ui/main.qml:274
+#: ui/main.qml:281
 #, kde-format
 msgctxt "Battery charge percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/main.qml:314
+#: ui/main.qml:321
 #, kde-format
 msgctxt "A format string with %1 as the short symbol for Watt"
 msgid "%.0f %1"
 msgstr "%.0f %1"
 
-#: ui/main.qml:315
+#: ui/main.qml:322
 #, kde-format
 msgctxt "A format string with %1 as the percentage symbol '%'"
 msgid "%.0f %1"
 msgstr "%.0f %1"
 
-#: ui/main.qml:334
+#: ui/main.qml:341
 #, kde-format
 msgid "Charge Percentage"
 msgstr "Percento nabitia"
 
-#: ui/main.qml:344
+#: ui/main.qml:351
 #, kde-format
 msgid "Energy Consumption"
 msgstr "Spotreba energie"
 
-#: ui/main.qml:360
+#: ui/main.qml:367
 #, kde-format
 msgid "Last hour"
 msgstr "Posledná hodina"
 
-#: ui/main.qml:361
+#: ui/main.qml:368
 #, kde-format
 msgid "Last 2 hours"
 msgstr "Posledné 2 hodiny"
 
-#: ui/main.qml:362
+#: ui/main.qml:369
 #, kde-format
 msgid "Last 12 hours"
 msgstr "Posledných 12 hodín"
 
-#: ui/main.qml:363
+#: ui/main.qml:370
 #, kde-format
 msgid "Last 24 hours"
 msgstr "Posledných 24 hodín"
 
-#: ui/main.qml:364
+#: ui/main.qml:371
 #, kde-format
 msgid "Last 48 hours"
 msgstr "Posledných 48 hodín"
 
-#: ui/main.qml:365
+#: ui/main.qml:372
 #, kde-format
 msgid "Last 7 days"
 msgstr "Posledných 7 dní"
 
-#: ui/main.qml:373
+#: ui/main.qml:380
 #, kde-format
 msgid "Timespan"
 msgstr "Časový rozsah"
 
-#: ui/main.qml:374
+#: ui/main.qml:381
 #, kde-format
 msgid "Timespan of data to display"
 msgstr "Časový rozsah zobrazených údajov"
 
-#: ui/main.qml:380
+#: ui/main.qml:387
 #, kde-format
 msgid "Refresh"
 msgstr "Obnoviť"
 
-#: ui/main.qml:439
+#: ui/main.qml:421
 #, kde-format
 msgid "%1:"
 msgstr "%1:"

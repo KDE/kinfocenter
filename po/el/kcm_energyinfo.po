@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:55+0000\n"
+"POT-Creation-Date: 2026-11-29 16:11+0000\n"
 "PO-Revision-Date: 2024-09-19 21:47+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -27,7 +27,7 @@ msgctxt "@info:status"
 msgid "No history information for this time span"
 msgstr "Δεν υπάρχουν πληροφορίες ιστορικού γι' αυτό το χρονικό εύρος"
 
-#: ui/main.qml:31 ui/main.qml:243
+#: ui/main.qml:31 ui/main.qml:250
 #, kde-format
 msgid "Battery"
 msgstr "Μπαταρία"
@@ -227,174 +227,174 @@ msgstr "Υβρίδιο νικελίου μετάλλου"
 msgid "Unknown technology"
 msgstr "Άγνωστη τεχνολογία"
 
-#: ui/main.qml:127
+#: ui/main.qml:134
 #, fuzzy, kde-format
 msgctxt "@info:status"
 msgid "No energy information available on this system"
 msgstr "Δεν υπάρχουν πληροφορίες για την ενέργεια σε αυτό το σύστημα"
 
-#: ui/main.qml:228
+#: ui/main.qml:235
 #, fuzzy, kde-format
 msgid "PDA Battery"
 msgstr "Μπαταρία PDA"
 
-#: ui/main.qml:229
+#: ui/main.qml:236
 #, kde-format
 msgid "UPS Battery"
 msgstr "Μπαταρία UPS"
 
-#: ui/main.qml:230
+#: ui/main.qml:237
 #, kde-format
 msgid "Internal Battery"
 msgstr "Εσωτερική μπαταρία"
 
-#: ui/main.qml:231
+#: ui/main.qml:238
 #, kde-format
 msgid "Mouse Battery"
 msgstr "Μπαταρία ποντικιού"
 
-#: ui/main.qml:232
+#: ui/main.qml:239
 #, kde-format
 msgid "Keyboard Battery"
 msgstr "Μπαταρία πληκτρολογίου"
 
-#: ui/main.qml:233
+#: ui/main.qml:240
 #, fuzzy, kde-format
 #| msgid "Keyboard battery"
 msgid "Keyboard/Mouse Battery"
 msgstr "Μπαταρία πληκτρολογίου/ποντικιού"
 
-#: ui/main.qml:234
+#: ui/main.qml:241
 #, fuzzy, kde-format
 #| msgid "Battery"
 msgid "Camera Battery"
 msgstr "Μπαταρία κάμερας"
 
-#: ui/main.qml:235
+#: ui/main.qml:242
 #, kde-format
 msgid "Phone Battery"
 msgstr "Μπαταρία τηλεφώνου"
 
-#: ui/main.qml:236
+#: ui/main.qml:243
 #, kde-format
 msgid "Monitor Battery"
 msgstr "Μπαταρία οθόνης"
 
-#: ui/main.qml:237
+#: ui/main.qml:244
 #, fuzzy, kde-format
 msgid "Gaming Input Battery"
 msgstr "Μπαταρία χειριστηρίου παιχνιδιών"
 
-#: ui/main.qml:238
+#: ui/main.qml:245
 #, fuzzy, kde-format
 #| msgid "Mouse battery"
 msgid "Bluetooth Battery"
 msgstr "Μπαταρία Bluetooth"
 
-#: ui/main.qml:239
+#: ui/main.qml:246
 #, fuzzy, kde-format
 #| msgid "Battery"
 msgid "Tablet Battery"
 msgstr "Μπαταρία tablet"
 
-#: ui/main.qml:240
+#: ui/main.qml:247
 #, fuzzy, kde-format
 #| msgid "Phone battery"
 msgid "Headphone Battery"
 msgstr "Μπαταρία ακουστικών"
 
-#: ui/main.qml:241
+#: ui/main.qml:248
 #, fuzzy, kde-format
 #| msgid "Keyboard battery"
 msgid "Headset Battery"
 msgstr "Μπαταρία ακουστικών με μικρόφωνο"
 
-#: ui/main.qml:242
+#: ui/main.qml:249
 #, fuzzy, kde-format
 #| msgid "Keyboard battery"
 msgid "Touchpad Battery"
 msgstr "Μπαταρία επιφάνειας αφής"
 
-#: ui/main.qml:273
+#: ui/main.qml:280
 #, fuzzy, kde-format
 msgctxt "Battery charge percentage"
 msgid "%1% (Charging)"
 msgstr "%1% (Φορτίζεται)"
 
-#: ui/main.qml:274
+#: ui/main.qml:281
 #, kde-format
 msgctxt "Battery charge percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/main.qml:314
+#: ui/main.qml:321
 #, fuzzy, kde-format
 msgctxt "A format string with %1 as the short symbol for Watt"
 msgid "%.0f %1"
 msgstr "%.0f %1"
 
-#: ui/main.qml:315
+#: ui/main.qml:322
 #, fuzzy, kde-format
 msgctxt "A format string with %1 as the percentage symbol '%'"
 msgid "%.0f %1"
 msgstr "%.0f %1"
 
-#: ui/main.qml:334
+#: ui/main.qml:341
 #, kde-format
 msgid "Charge Percentage"
 msgstr "Ποσοστό φόρτισης"
 
-#: ui/main.qml:344
+#: ui/main.qml:351
 #, kde-format
 msgid "Energy Consumption"
 msgstr "Κατανάλωση ενέργειας"
 
-#: ui/main.qml:360
+#: ui/main.qml:367
 #, kde-format
 msgid "Last hour"
 msgstr "Τελευταία ώρα"
 
-#: ui/main.qml:361
+#: ui/main.qml:368
 #, kde-format
 msgid "Last 2 hours"
 msgstr "Τελευταίες 2 ώρες"
 
-#: ui/main.qml:362
+#: ui/main.qml:369
 #, kde-format
 msgid "Last 12 hours"
 msgstr "Τελευταίες 12 ώρες"
 
-#: ui/main.qml:363
+#: ui/main.qml:370
 #, kde-format
 msgid "Last 24 hours"
 msgstr "Τελευταίες 24 ώρες"
 
-#: ui/main.qml:364
+#: ui/main.qml:371
 #, kde-format
 msgid "Last 48 hours"
 msgstr "Τελευταίες 48 ώρες"
 
-#: ui/main.qml:365
+#: ui/main.qml:372
 #, kde-format
 msgid "Last 7 days"
 msgstr "Τελευταίες 7 ημέρες"
 
-#: ui/main.qml:373
+#: ui/main.qml:380
 #, kde-format
 msgid "Timespan"
 msgstr "Χρονικό διάστημα"
 
-#: ui/main.qml:374
+#: ui/main.qml:381
 #, kde-format
 msgid "Timespan of data to display"
 msgstr "Χρονικό διάστημα για εμφάνιση δεδομένων"
 
-#: ui/main.qml:380
+#: ui/main.qml:387
 #, kde-format
 msgid "Refresh"
 msgstr "Ανανέωση"
 
-#: ui/main.qml:439
+#: ui/main.qml:421
 #, kde-format
 msgid "%1:"
 msgstr "%1:"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_energyinfo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-30 00:55+0000\n"
+"POT-Creation-Date: 2026-11-29 16:11+0000\n"
 "PO-Revision-Date: 2021-07-12 00:41+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -21,7 +21,7 @@ msgctxt "@info:status"
 msgid "No history information for this time span"
 msgstr "Não estão disponíveis informações de energia neste sistema"
 
-#: ui/main.qml:31 ui/main.qml:243
+#: ui/main.qml:31 ui/main.qml:250
 #, kde-format
 msgid "Battery"
 msgstr "Bateria"
@@ -223,181 +223,181 @@ msgstr "Hidreto de níquel-metal"
 msgid "Unknown technology"
 msgstr "Tecnologia desconhecida"
 
-#: ui/main.qml:127
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:status"
 msgid "No energy information available on this system"
 msgstr "Não estão disponíveis informações de energia neste sistema"
 
-#: ui/main.qml:228
+#: ui/main.qml:235
 #, fuzzy, kde-format
 #| msgid "PDA battery"
 msgid "PDA Battery"
 msgstr "Bateria do PDA"
 
-#: ui/main.qml:229
+#: ui/main.qml:236
 #, fuzzy, kde-format
 #| msgid "UPS battery"
 msgid "UPS Battery"
 msgstr "Bateria da UPS"
 
-#: ui/main.qml:230
+#: ui/main.qml:237
 #, fuzzy, kde-format
 #| msgid "Internal battery"
 msgid "Internal Battery"
 msgstr "Bateria interna"
 
-#: ui/main.qml:231
+#: ui/main.qml:238
 #, fuzzy, kde-format
 #| msgid "Mouse battery"
 msgid "Mouse Battery"
 msgstr "Bateria do rato"
 
-#: ui/main.qml:232
+#: ui/main.qml:239
 #, fuzzy, kde-format
 #| msgid "Keyboard battery"
 msgid "Keyboard Battery"
 msgstr "Bateria do teclado"
 
-#: ui/main.qml:233
+#: ui/main.qml:240
 #, fuzzy, kde-format
 #| msgid "Keyboard battery"
 msgid "Keyboard/Mouse Battery"
 msgstr "Bateria do teclado"
 
-#: ui/main.qml:234
+#: ui/main.qml:241
 #, fuzzy, kde-format
 #| msgid "Battery"
 msgid "Camera Battery"
 msgstr "Bateria"
 
-#: ui/main.qml:235
+#: ui/main.qml:242
 #, fuzzy, kde-format
 #| msgid "Phone battery"
 msgid "Phone Battery"
 msgstr "Bateria do telefone"
 
-#: ui/main.qml:236
+#: ui/main.qml:243
 #, fuzzy, kde-format
 #| msgid "Monitor battery"
 msgid "Monitor Battery"
 msgstr "Bateria do monitor"
 
-#: ui/main.qml:237
+#: ui/main.qml:244
 #, kde-format
 msgid "Gaming Input Battery"
 msgstr ""
 
-#: ui/main.qml:238
+#: ui/main.qml:245
 #, fuzzy, kde-format
 #| msgid "Mouse battery"
 msgid "Bluetooth Battery"
 msgstr "Bateria do rato"
 
-#: ui/main.qml:239
+#: ui/main.qml:246
 #, fuzzy, kde-format
 #| msgid "Battery"
 msgid "Tablet Battery"
 msgstr "Bateria"
 
-#: ui/main.qml:240
+#: ui/main.qml:247
 #, fuzzy, kde-format
 #| msgid "Phone battery"
 msgid "Headphone Battery"
 msgstr "Bateria do telefone"
 
-#: ui/main.qml:241
+#: ui/main.qml:248
 #, fuzzy, kde-format
 #| msgid "Keyboard battery"
 msgid "Headset Battery"
 msgstr "Bateria do teclado"
 
-#: ui/main.qml:242
+#: ui/main.qml:249
 #, fuzzy, kde-format
 #| msgid "Keyboard battery"
 msgid "Touchpad Battery"
 msgstr "Bateria do teclado"
 
-#: ui/main.qml:273
+#: ui/main.qml:280
 #, kde-format
 msgctxt "Battery charge percentage"
 msgid "%1% (Charging)"
 msgstr "%1% (A Carregar)"
 
-#: ui/main.qml:274
+#: ui/main.qml:281
 #, kde-format
 msgctxt "Battery charge percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/main.qml:314
+#: ui/main.qml:321
 #, kde-format
 msgctxt "A format string with %1 as the short symbol for Watt"
 msgid "%.0f %1"
 msgstr ""
 
-#: ui/main.qml:315
+#: ui/main.qml:322
 #, kde-format
 msgctxt "A format string with %1 as the percentage symbol '%'"
 msgid "%.0f %1"
 msgstr ""
 
-#: ui/main.qml:334
+#: ui/main.qml:341
 #, kde-format
 msgid "Charge Percentage"
 msgstr "Percentagem da Carga"
 
-#: ui/main.qml:344
+#: ui/main.qml:351
 #, kde-format
 msgid "Energy Consumption"
 msgstr "Consumo de Energia"
 
-#: ui/main.qml:360
+#: ui/main.qml:367
 #, kde-format
 msgid "Last hour"
 msgstr "Última hora"
 
-#: ui/main.qml:361
+#: ui/main.qml:368
 #, kde-format
 msgid "Last 2 hours"
 msgstr "Últimas 2 horas"
 
-#: ui/main.qml:362
+#: ui/main.qml:369
 #, kde-format
 msgid "Last 12 hours"
 msgstr "Últimas 12 horas"
 
-#: ui/main.qml:363
+#: ui/main.qml:370
 #, kde-format
 msgid "Last 24 hours"
 msgstr "Últimas 24 horas"
 
-#: ui/main.qml:364
+#: ui/main.qml:371
 #, kde-format
 msgid "Last 48 hours"
 msgstr "Últimas 48 horas"
 
-#: ui/main.qml:365
+#: ui/main.qml:372
 #, kde-format
 msgid "Last 7 days"
 msgstr "Últimos 7 dias"
 
-#: ui/main.qml:373
+#: ui/main.qml:380
 #, kde-format
 msgid "Timespan"
 msgstr "Período de tempo"
 
-#: ui/main.qml:374
+#: ui/main.qml:381
 #, kde-format
 msgid "Timespan of data to display"
 msgstr "O período de tempo a mostrar"
 
-#: ui/main.qml:380
+#: ui/main.qml:387
 #, kde-format
 msgid "Refresh"
 msgstr "Actualizar"
 
-#: ui/main.qml:439
+#: ui/main.qml:421
 #, kde-format
 msgid "%1:"
 msgstr "%1:"
