@@ -1,0 +1,285 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_about-distro\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 10:13+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: CPUEntry.cpp:17
+#, kde-format
+msgid "Processor:"
+msgid_plural "Processors:"
+msgstr[0] "Protsessor:"
+msgstr[1] "Protsessorlar:"
+
+#: CPUEntry.cpp:22
+#, kde-format
+msgctxt ""
+"unknown CPU type/product name; presented as `Processors: 4 × Unknown Type'"
+msgid "Unknown Type"
+msgstr "Nomaʼlum tur"
+
+#: GPUEntry.cpp:17
+#, kde-format
+msgctxt "@label %1 is the GPU index number"
+msgid "Graphics Processor %1:"
+msgstr "Grafik protsessor %1:"
+
+#: GPUEntry.cpp:18
+#, kde-format
+msgid "Graphics Processor:"
+msgstr "Grafik protsessor:"
+
+#: GPUEntry.cpp:28
+#, kde-format
+msgctxt "@label GPU type"
+msgid "integrated"
+msgstr "örnatilgan (integratsiyalaşgan)"
+
+#: GPUEntry.cpp:30
+#, kde-format
+msgctxt "@label GPU type"
+msgid "discrete"
+msgstr "diskret"
+
+#: GPUEntry.cpp:32
+#, kde-format
+msgctxt "@label GPU type. GPU of a virtual machine"
+msgid "virtual"
+msgstr "virtual"
+
+#: GraphicsPlatformEntry.cpp:10
+#, kde-format
+msgid "Graphics Platform:"
+msgstr "Grafika platformasi:"
+
+#: KernelEntry.cpp:11
+#, kde-format
+msgid "Kernel Version:"
+msgstr "Yadro versiyasi:"
+
+#: KernelEntry.cpp:23
+#, kde-format
+msgctxt "@label %1 is the kernel version, %2 CPU bit width (e.g. 32 or 64)"
+msgid "%1 (%2-bit)"
+msgstr "%1 (%2-bit)"
+
+#: main.cpp:201
+#, kde-format
+msgctxt "@label"
+msgid "Manufacturer:"
+msgstr "Işlab çiqaruvçi:"
+
+#: main.cpp:204 main.cpp:221
+#, kde-format
+msgctxt "@label"
+msgid "Product Name:"
+msgstr "Mahsulot nomi:"
+
+#: main.cpp:207
+#, kde-format
+msgctxt "@label"
+msgid "System Version:"
+msgstr "Tizim versiyasi:"
+
+#: main.cpp:210 main.cpp:224
+#, kde-format
+msgctxt "@label"
+msgid "Serial Number:"
+msgstr "Seriya raqami:"
+
+#: main.cpp:214 main.cpp:231
+#, kde-format
+msgctxt "@label unknown entry in table"
+msgid "Unknown:"
+msgstr "Nomaʼlum:"
+
+#: main.cpp:227
+#, kde-format
+msgctxt "@label uboot is the name of a bootloader for embedded devices"
+msgid "U-Boot Version:"
+msgstr "U-Boot versiyasi:"
+
+#: main.cpp:265
+#, kde-format
+msgid "KDE Frameworks Version:"
+msgstr "KDE Frameworks versiyasi:"
+
+#: main.cpp:266
+#, kde-format
+msgid "Qt Version:"
+msgstr "Qt versiyasi:"
+
+#: MemoryEntry.cpp:24
+#, kde-format
+msgid "Memory:"
+msgstr "Xotira:"
+
+#: MemoryEntry.cpp:129
+#, kde-format
+msgctxt ""
+"@label, %1 is the total amount of installed system memory, %2 is the amount "
+"of which is usable, both expressed as 7.7 GiB"
+msgid "%1 of RAM (%2 usable)"
+msgstr "%1 RAM (%2 işlatilişi mumkin)"
+
+#: MemoryEntry.cpp:137
+#, kde-format
+msgctxt ""
+"@label, %1 is the amount of installed system memory expressed as 7.7 GiB"
+msgid "%1 of RAM"
+msgstr "%1 operativ xotira (RAM)"
+
+#: MemoryEntry.cpp:144
+#, kde-format
+msgctxt "@label, %1 is the amount of usable system memory expressed as 7.7 GiB"
+msgid "%1 of usable RAM"
+msgstr "%1 işlatilişi mumkin bölgan RAM"
+
+#: MemoryEntry.cpp:150
+#, kde-format
+msgctxt "@label, Unknown amount of system memory"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: MemoryEntry.cpp:158
+#, kde-format
+msgctxt "@info:tooltip, referring to system memory or RAM"
+msgid ""
+"Some memory is reserved for use by the kernel or system hardware such as "
+"integrated graphics memory."
+msgstr "Xotiraning bir qismi yadro yoki apparat vositalari uçun ajratilgan."
+
+#: MemoryEntry.cpp:166
+#, kde-format
+msgctxt "@info:tooltip, referring to system memory or RAM"
+msgid ""
+"The amount of usable memory may be lower than the displayed amount because "
+"some memory is reserved for use by the kernel or system hardware, such as "
+"integrated graphics memory."
+msgstr ""
+"Işlatilişi mumkin bölgan xotira miqdori körsatilganidan kamroq bölişi mumkin."
+
+#: MemoryEntry.cpp:175
+#, kde-format
+msgctxt "@info:tooltip, referring to system memory or RAM"
+msgid ""
+"The amount of memory displayed may be lower than the installed amount "
+"because some memory is reserved for use by the kernel or system hardware, "
+"such as integrated graphics memory."
+msgstr ""
+"Körsatilgan xotira hajmi örnatilganidan kamroq bölişi mumkin, çunki maʼlum "
+"qismi yadro yoki tizim qurilmalari tomonidan band qilingan."
+
+#: OSVersionEntry.cpp:9
+#, kde-format
+msgid "Operating System:"
+msgstr "Operatsion tizim:"
+
+#: OSVersionEntry.cpp:11
+#, kde-format
+msgctxt "@label %1 is the distro name, %2 is the version"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: OSVersionEntry.cpp:13
+#, kde-format
+msgctxt ""
+"@label %1 is the distro name, %2 is the version, %3 is the 'build' which "
+"should be a number, or 'rolling'"
+msgid "%1 %2 Build: %3"
+msgstr "%1 %2 Yiğiş: %3"
+
+#: PlasmaEntry.cpp:15
+#, kde-format
+msgid "KDE Plasma Version:"
+msgstr "KDE Plasma versiyasi:"
+
+#: ThirdPartyEntry.cpp:12
+#, kde-format
+msgctxt "Unused but needs to be : to avoid assertion in Entry constructor"
+msgid ":"
+msgstr ":"
+
+#: ui/main.qml:137
+#, kde-format
+msgctxt "@title"
+msgid "Serial Number"
+msgstr "Seriya raqami"
+
+#: ui/main.qml:143
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: ui/main.qml:147
+#, kde-format
+msgctxt "@info:status"
+msgid "Serial number copied to clipboard"
+msgstr "Seriya raqami vaqtinçalik xotiraga nusxalandi"
+
+#: ui/main.qml:193
+#, kde-format
+msgctxt "@action:button show a hidden entry in an overlay"
+msgid "Show"
+msgstr "Körsatiş"
+
+#: ui/main.qml:206
+#, kde-format
+msgctxt "@title:group"
+msgid "Software"
+msgstr "Dasturiy (Software)"
+
+#: ui/main.qml:214
+#, kde-format
+msgctxt "@title:group"
+msgid "Hardware"
+msgstr "Apparat taʼminoti"
+
+#: ui/main.qml:229
+#, kde-format
+msgctxt "@action:button"
+msgid "Launch %1…"
+msgstr "%1 ni işga tuşiriş…"
+
+#: ui/main.qml:230
+#, kde-format
+msgctxt "@info:tooltip launches kinfocenter from systemsettings"
+msgid "See more detailed system information"
+msgstr "Batafsil tizim maʼlumotlarini köriş"
+
+#: ui/main.qml:238 ui/main.qml:249
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy Details"
+msgstr "Tafsilotlarni nusxalaş"
+
+#: ui/main.qml:241 ui/main.qml:255 ui/main.qml:264
+#, kde-format
+msgctxt "@info:status"
+msgid "System information copied to clipboard"
+msgstr "Tizim maʼlumotlari vaqtinçalik xotiraga nusxalandi"
+
+#: ui/main.qml:252
+#, kde-format
+msgctxt "@action:button Copy Details..."
+msgid "In current language"
+msgstr "Joriy tilda"
+
+#: ui/main.qml:261
+#, kde-format
+msgctxt "@action:button Copy Details..."
+msgid "In English"
+msgstr "Ingliz tilida"
