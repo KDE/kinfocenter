@@ -51,6 +51,7 @@
         "Description[tr]": "Wayland Bileşikleştiricisi Bilgisi",
         "Description[ug]": "Wayland بىرىكتۈرگۈچ ھەققىدىكى ئۇچۇر",
         "Description[uk]": "Відомості щодо засобу композиції Wayland",
+        "Description[uz]": "Wayland kompozitori haqida maʼlumot",
         "Description[vi]": "Thông tin về Trình kết hợp Wayland",
         "Description[zh_CN]": "关于 Wayland 显示合成器的信息。",
         "Description[zh_TW]": "關於 Wayland 合成器的資訊",
@@ -106,6 +107,7 @@
         "Name[sv]": "Wayland",
         "Name[tr]": "Wayland",
         "Name[uk]": "Wayland",
+        "Name[uz]": "Wayland",
         "Name[vi]": "Wayland",
         "Name[zh_CN]": "Wayland",
         "Name[zh_TW]": "Wayland"
@@ -149,6 +151,7 @@
     "X-KDE-Keywords[tr]": "wayland,bileşikleştirici,bileştirici,görüntü,ekran,sistem bilgisi,dxdiag",
     "X-KDE-Keywords[ug]": "Wayland,Compositor,Display,System Information,dxdiag,بىرىكتۈرگۈچ,كۆرسەتكۈچ,سىستېما ئۇچۇرى",
     "X-KDE-Keywords[uk]": "Wayland,Compositor,Display,System Information,dxdiag,композиція,засіб,дисплей,монітор,відомості щодо системи",
+    "X-KDE-Keywords[uz]": "Wayland,Kompozitor,Displey,Tizim maʼlumotlari,dxdiag",
     "X-KDE-Keywords[zh_CN]": "Wayland,Compositor,Display,System Information,dxdiag,directx,xianshitexiaohunheqi,texiao,hunheqi,xianshi,xianshiqi,xitongxinxi,显示特效混合器,特效,混合器,显示,显示器,系统信息",
     "X-KDE-Keywords[zh_TW]": "Wayland,合成器,顯示,系統資訊",
     "X-KDE-OnlyShowOnQtPlatforms": [

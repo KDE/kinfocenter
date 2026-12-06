@@ -52,6 +52,7 @@
         "Description[tr]": "Gelişmiş CPU Bilgisi",
         "Description[ug]": "ئالىي CPU ئۇچۇرى",
         "Description[uk]": "Додаткові відомості щодо процесора",
+        "Description[uz]": "Protsessor böyiça kengaytirilgan maʼlumotlar",
         "Description[vi]": "Thông tin nâng cao về CPU",
         "Description[zh_CN]": "高级 CPU 信息",
         "Description[zh_TW]": "進階 CPU 資訊",
@@ -106,6 +107,7 @@
         "Name[ta]": "சீபியூ",
         "Name[tr]": "CPU",
         "Name[uk]": "Процесор",
+        "Name[uz]": "Protsessor",
         "Name[vi]": "CPU",
         "Name[zh_CN]": "CPU",
         "Name[zh_TW]": "CPU"
@@ -154,6 +156,7 @@
     "X-KDE-Keywords[tr]": "cpu,amd,intel,arm,yönergeled,çekirdek,mimâri,bayt,bayt sırası",
     "X-KDE-Keywords[ug]": "cpu,amd,intel,arm,instructions,cores,architecture,byte order,قۇرۇلما,يادرو,تەرتىپ",
     "X-KDE-Keywords[uk]": "cpu,amd,intel,arm,instructions,cores,architecture,byte order,процесор,амд,інтел,арм,інструкції,ядра,архітектура,порядок байтів",
+    "X-KDE-Keywords[uz]": "cpu,protsessor,amd,intel,arm,körsatmalar,yadrolar,arxitektura,baytlar tartibi",
     "X-KDE-Keywords[vi]": "cpu,amd,intel,arm,instructions,cores,architecture,byte order,lệnh,lõi,kiến trúc,thứ tự byte",
     "X-KDE-Keywords[zh_CN]": "cpu,amd,intel,arm,instructions,cores,architecture,byte order,zhongyangchuliqi,chuliqi,zhilingji,chuliqihexin,hexin,neihe,hexinshuliang,jiagou,tixi,zijieshunxu,中央处理器,处理器,指令集,处理器核心,核心,内核,核心数量,架构,体系,字节顺序",
     "X-KDE-Keywords[zh_TW]": "指令集,架構,位元順序"

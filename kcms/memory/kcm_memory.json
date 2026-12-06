@@ -47,6 +47,7 @@
         "Description[tr]": "Bellek Bilgisi",
         "Description[ug]": "ئەسلەك ئۇچۇرى",
         "Description[uk]": "Інформація щодо пам'яті",
+        "Description[uz]": "Xotira haqida maʼlumot",
         "Description[zh_CN]": "内存信息",
         "Description[zh_TW]": "記憶體資訊",
         "Icon": "memory",
@@ -187,6 +188,7 @@
     "X-KDE-Keywords[tr]": "bellek,memory,ram,dmidecode",
     "X-KDE-Keywords[ug]": "Memory,RAM,dmidecode,ئەسلەك,ئىچكى ساقلىغۇچ,كود يەشكۈچ",
     "X-KDE-Keywords[uk]": "Memory,RAM,dmidecode,пам'ять,оперативна",
+    "X-KDE-Keywords[uz]": "Xotira,RAM,dmidecode",
     "X-KDE-Keywords[zh_CN]": "Memory,RAM,dmidecode,neicun,yuncun,yunxingneicun,dmijiema,内存,运存,运行内存,DMI 解码",
     "X-KDE-Keywords[zh_TW]": "記憶體"
 }

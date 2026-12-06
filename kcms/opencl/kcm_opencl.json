@@ -49,6 +49,7 @@
         "Description[tr]": "OpenCL API'si Bilgisi",
         "Description[ug]": "OpenCL API ئۇچۇرى",
         "Description[uk]": "Інформація щодо програмного інтерфейсу OpenCL",
+        "Description[uz]": "OpenCL API maʼlumotlari",
         "Description[vi]": "Thông tin về API OpenCL",
         "Description[zh_CN]": "OpenCL API 信息",
         "Description[zh_TW]": "OpenCL API 資訊",
@@ -99,6 +100,7 @@
         "Name[sv]": "OpenCL",
         "Name[tr]": "OpenCL",
         "Name[uk]": "OpenCL",
+        "Name[uz]": "OpenCL",
         "Name[vi]": "OpenCL",
         "Name[zh_CN]": "OpenCL",
         "Name[zh_TW]": "OpenCL"
@@ -142,6 +144,7 @@
     "X-KDE-Keywords[tr]": "opencl,video kartı,donanım hızlandırması, donanım ivmelendirmesi,grafik,dxdiag",
     "X-KDE-Keywords[ug]": "OpenCL,VideoCard,Hardware Acceleration,Graphics,dxdiag,كۆرسىتىش كارتىسى,قاتتىق دېتال تېزلىتىش,گىرافىك",
     "X-KDE-Keywords[uk]": "OpenCL,VideoCard,Hardware Acceleration,Graphics,dxdiag,відеокартка,апаратне прискорення,графіка",
+    "X-KDE-Keywords[uz]": "OpenCL,Videokarta,Apparat tezlatişi,Grafika,dxdiag",
     "X-KDE-Keywords[zh_CN]": "OpenCL,VideoCard,Hardware Acceleration,Graphics,dxdiag,directx,xianka,xianshika,yingjianjiasu,tuxing,GPU,显卡,显示卡,硬件加速,图形",
     "X-KDE-Keywords[zh_TW]": "OpenCL,硬體加速,顯示卡,圖形"
 }

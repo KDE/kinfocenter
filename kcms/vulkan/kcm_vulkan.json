@@ -51,6 +51,7 @@
         "Description[tr]": "Vulkan Grafik API'si Bilgisi",
         "Description[ug]": "Vulkan گىرافىك API ئۇچۇرى",
         "Description[uk]": "Далі щодо графічного програмного інтерфейсу Vulkan",
+        "Description[uz]": "Vulkan grafik API maʼlumotlari",
         "Description[vi]": "Thông tin API đồ hoạ Vulkan",
         "Description[zh_CN]": "Vulkan 图形 API 信息",
         "Description[zh_TW]": "Vulkan 圖形 API 資訊",
@@ -104,6 +105,7 @@
         "Name[sv]": "Vulkan",
         "Name[tr]": "Vulkan",
         "Name[uk]": "Vulkan",
+        "Name[uz]": "Vulkan",
         "Name[vi]": "Vulkan",
         "Name[zh_CN]": "Vulkan",
         "Name[zh_TW]": "Vulkan"
@@ -145,6 +147,7 @@
     "X-KDE-Keywords[sv]": "Vulkan,Videokort,Maskinvaruacceleration,Grafik,dxdiag,vulkaninfo",
     "X-KDE-Keywords[tr]": "vulkan,video kartı,donanım hızlandırması,donanım ivmelendirmesi,grafik,dxdiag,vulkaninfo",
     "X-KDE-Keywords[uk]": "Vulkan,VideoCard,Hardware Acceleration,Graphics,dxdiag,vulkaninfo,вулкан,відеокартка,апаратне прискорення,графіка",
+    "X-KDE-Keywords[uz]": "Vulkan,Videokarta,Apparat tezlatişi,Grafika,dxdiag,vulkaninfo",
     "X-KDE-Keywords[zh_CN]": "Vulkan,VideoCard,Hardware Acceleration,Graphics,dxdiag,vulkaninfo,directx,xianka,xianshika,yingjianjiasu,tuxing,GPU,显卡,显示卡,硬件加速,图形",
     "X-KDE-Keywords[zh_TW]": "硬體加速,顯示卡,圖形"
 }
