@@ -151,7 +151,7 @@ msgstr "%1 işlatilişi mumkin bölgan RAM"
 #, kde-format
 msgctxt "@label, Unknown amount of system memory"
 msgid "Unknown"
-msgstr "Nomalum"
+msgstr "Nomaʼlum"
 
 #: MemoryEntry.cpp:158
 #, kde-format
