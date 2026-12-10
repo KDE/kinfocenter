@@ -17,7 +17,6 @@ target_link_libraries(kcm_samba_static
     KF6::KIOCore
     KF6::Solid
     KF6::I18n
-    KF6::KCMUtils
     KF6::KIOWidgets
 )
 

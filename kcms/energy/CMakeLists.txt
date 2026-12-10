@@ -15,7 +15,6 @@ target_link_libraries(kcm_energyinfo PRIVATE
   Qt::DBus
   Qt::Gui
   Qt::Qml
-  Qt6::Graphs
   KF6::CoreAddons
   KF6::I18n
   KF6::KCMUtilsQuick

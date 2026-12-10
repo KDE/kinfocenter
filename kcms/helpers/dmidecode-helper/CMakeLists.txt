@@ -6,7 +6,6 @@ set_package_properties(dmidecode PROPERTIES TYPE RUNTIME)
 
 add_executable(kinfocenter-dmidecode-helper helper.cpp)
 target_link_libraries(kinfocenter-dmidecode-helper
-    Qt::Widgets
     KF6::AuthCore
     KF6::I18n
 )
