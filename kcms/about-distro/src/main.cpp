@@ -240,7 +240,7 @@ public:
                 qWarning("Devicetree: could not retrieve value from node %s\n", qUtf8Printable(fdtNode));
                 return {};
             }
-            return fdtNodeFile.readLine();
+            return QString(fdtNodeFile.readLine().constData());
         }
         return {};
     }
