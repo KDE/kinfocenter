@@ -113,7 +113,7 @@
     "X-KDE-Keywords[ka]": "lm_sensors,sensors,temp,temperature,volt,voltage,sensors,fan,fan speed,monitoring,amp,amps,current,power;სენსორები;კვება;ვოლტაჟი;ტემპერატურა;ვენტილატორი;მონიტორინგი",
     "X-KDE-Keywords[ko]": "센서,온도,전압,볼트,팬,팬 속도,모니터,모니터링,암페어,전류,전원,전력",
     "X-KDE-Keywords[lt]": "lm_sensors,sensors,temp,temperature,volt,voltage,sensors,fan,fan speed,monitoring,amp,amps,current,power,jutikliai,davikliai,temperatūra,temperatura,voltas,voltai,įtampa,itampa,jutikliai,davikliai,ventiliatorius,ventiliatoriaus greitis,ventiliatorių greitis,ventiliatoriu greitis,stebėsena,stebesena,stebėjimas,stebejimas,amperas,amperai,srovė,srove,elektros srovė,elektros srove,galia",
-    "X-KDE-Keywords[lv]": "lm_sensors,sensori,temp,temperatūra,volti,spriegums,sensori,ventilators,ventilatora ātrums,pārraudzīšana,monitorēt,amp,apmēri,strāva,jauda",
+    "X-KDE-Keywords[lv]": "lm_sensors,sensori,temp,temperatūra,volti,spriegums,sensori,ventilators,ventilatora ātrums,pārraudzīšana,monitorēt,amp,ampēri,strāva,jauda,sensors,temperature,volt,voltage,fan,fan speed,monitoring,amps,current,power",
     "X-KDE-Keywords[nl]": "lm_sensors,sensors,temp,temperatuur,volt,voltage,sensors,fan,fansnelheid,monitoring,amp,amps,stroom,energie,power",
     "X-KDE-Keywords[nn]": "lm_sensors,sensors,sensorar,temp,temperatur,volt,spenning,vifte,viftefart,overvaking,amp,ampere,straum,straumstyrke,energi",
     "X-KDE-Keywords[pl]": "lm_sensors,czujniki,temp,temperatura,wolt,napięcie,mierniki,wentylator,szybkość wentylatora,monitorowanie,natężenie,natężenie,prąd,moc",
