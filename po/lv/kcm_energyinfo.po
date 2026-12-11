@@ -295,7 +295,7 @@ msgstr "Austiņu baterija"
 #: ui/main.qml:248
 #, kde-format
 msgid "Headset Battery"
-msgstr "Uzgalvas ierīces baterija"
+msgstr "Austiņu baterija"
 
 #: ui/main.qml:249
 #, kde-format

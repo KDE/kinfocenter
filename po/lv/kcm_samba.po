@@ -37,7 +37,7 @@ msgstr "Piemontēti attālie koplietojumi"
 #, kde-format
 msgctxt "@info place holder for empty listview"
 msgid "There are no directories shared by users"
-msgstr "Lietotājs nekopīgo nevienu mapi"
+msgstr "Lietotāji nekopīgo nevienu mapi"
 
 #: ui/main.qml:92
 #, kde-format

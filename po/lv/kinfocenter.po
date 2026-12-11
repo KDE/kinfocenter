@@ -22,7 +22,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not load page content"
-msgstr "Lapas sarakstu ielādēt neizdevās"
+msgstr "Neizdevās ielādēt lapas saturu"
 
 #: CommandOutputContext.cpp:129
 #, kde-kuit-format
