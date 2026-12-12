@@ -54,18 +54,18 @@
 
 <abstract>
 <para
->Este documento descreve o Centro de Informações do &plasma;.</para>
+>Este documento descreve o Centro de informações do &plasma;.</para>
 </abstract>
 
 <keywordset>
 <keyword
 >Plasma</keyword>
 <keyword
->O Centro de Informações</keyword>
+>Centro de informações</keyword>
 <keyword
 >sistema</keyword>
 <keyword
->Informações</keyword>
+>informações</keyword>
 <keyword
 >módulo</keyword>
 </keywordset>
@@ -1125,7 +1125,7 @@
 >Créditos e licença</title>
 
 <para
->O Centro de Informações</para>
+>&infocenter;</para>
 <para
 >Direitos autorais do programa 1997-2001 Os desenvolvedores do &infocenter;</para>
 <para
