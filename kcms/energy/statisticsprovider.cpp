@@ -91,9 +91,20 @@ QVariantList StatisticsProvider::asPoints() const
 {
     QVariantList points;
     points.reserve(m_values.count());
+    // UPower records nothing while the system is suspended. Show such gaps as zero consumption
+    // instead of a straight line. Samples are about 30 seconds apart, but get downsampled to
+    // the 500 points requested in load() for long durations.
+    const quint32 maxInterval = qMax(5u * 60, 3 * m_duration / 500);
+    quint32 previousTime = 0;
     for (const HistoryReply &h : std::as_const(m_values)) {
         // in QML, point has two "real" attributes x and y defined as double-precision floats
-        points.append(QPointF(static_cast<qreal>(h.time) * 1000, h.value));
+        const qreal x = static_cast<qreal>(h.time) * 1000;
+        if (m_type == RateType && previousTime > 0 && h.time - previousTime > maxInterval) {
+            points.append(QPointF(static_cast<qreal>(previousTime) * 1000 + 1, 0));
+            points.append(QPointF(x - 1, 0));
+        }
+        points.append(QPointF(x, h.value));
+        previousTime = h.time;
     }
 
     if (!points.isEmpty()) {
