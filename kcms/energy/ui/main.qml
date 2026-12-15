@@ -293,6 +293,7 @@ KCM.SimpleKCM {
         duration: timespanCombo.duration
         device: root.currentUdi
         type: root.historyType
+        onDataChanged: graph.now = new Date()
     }
 
     // Set the padding for KCMUtils.SimpleKCM to the Kirigami.Page defaults

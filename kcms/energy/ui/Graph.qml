@@ -20,6 +20,7 @@ Item {
     property int yMax: 100
     readonly property int yMin: 0
     property int yStep: 20
+    property date now: new Date()
 
     Behavior on xDuration {
         NumberAnimation {
@@ -72,7 +73,7 @@ Item {
             id: aXe
 
             labelFormat: graphRoot.xDuration >= 3600 * 24 ? Qt.locale().dateTimeFormat(Locale.ShortFormat) : Qt.locale().timeFormat(Locale.ShortFormat)
-            max: new Date()
+            max: graphRoot.now
             min: new Date(max - (graphRoot.xDuration * 1000))
             subTickCount: 1
 
