@@ -103,7 +103,8 @@ Item {
         }
         axisY: ValueAxis {
             id: aYe
-            labelFormat: graphRoot.yLabel
+            labelFormat: "%.0f"
+            labelPostFormat: graphRoot.yLabel
             max: graphRoot.yMax
             min: graphRoot.yMin
             tickInterval: graphRoot.yMax === 100 ? 25.0 : graphRoot.yMax / 5

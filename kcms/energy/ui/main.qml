@@ -318,8 +318,8 @@ KCM.SimpleKCM {
                 xDuration: timespanCombo.duration
 
                 yLabel: root.historyType === HistoryModel.RateType ?
-                    i18nc("A format string with %1 as the short symbol for Watt", "%.0f %1",  "W") :
-                    i18nc("A format string with %1 as the percentage symbol '%'", "%.0f %1","%");
+                    i18nc("Axis label, %1 is the value, W the short symbol for Watt", "%1 W", "%1") :
+                    i18nc("Axis label, %1 is the value in percent", "%1%", "%1");
                 yMax: {
                     if (root.historyType === HistoryModel.RateType) {
                         // Ceil to next 10
