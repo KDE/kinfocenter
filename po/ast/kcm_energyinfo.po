@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kinfocenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 16:11+0000\n"
+"POT-Creation-Date: 2026-12-16 19:27+0000\n"
 "PO-Revision-Date: 2024-03-15 01:17+0100\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: Assamese <alministradores@softastur.org>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 24.02.0\n"
 
-#: ui/Graph.qml:180
+#: ui/Graph.qml:182
 #, kde-format
 msgctxt "@info:status"
 msgid "No history information for this time span"
@@ -316,74 +316,76 @@ msgctxt "Battery charge percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/main.qml:321
-#, kde-format
-msgctxt "A format string with %1 as the short symbol for Watt"
-msgid "%.0f %1"
-msgstr ""
-
 #: ui/main.qml:322
 #, kde-format
-msgctxt "A format string with %1 as the percentage symbol '%'"
-msgid "%.0f %1"
+msgctxt "Axis label, %1 is the value, W the short symbol for Watt"
+msgid "%1 W"
 msgstr ""
 
-#: ui/main.qml:341
+#: ui/main.qml:323
+#, fuzzy, kde-format
+#| msgctxt "%1 is a percentage value"
+#| msgid "%1%"
+msgctxt "Axis label, %1 is the value in percent"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/main.qml:342
 #, kde-format
 msgid "Charge Percentage"
 msgstr "Porcentaxe de la carga"
 
-#: ui/main.qml:351
+#: ui/main.qml:352
 #, kde-format
 msgid "Energy Consumption"
 msgstr "Consumu d'enerxía"
 
-#: ui/main.qml:367
+#: ui/main.qml:368
 #, kde-format
 msgid "Last hour"
 msgstr "La última hora"
 
-#: ui/main.qml:368
+#: ui/main.qml:369
 #, kde-format
 msgid "Last 2 hours"
 msgstr "Les últimes 2 hores"
 
-#: ui/main.qml:369
+#: ui/main.qml:370
 #, kde-format
 msgid "Last 12 hours"
 msgstr "Les últimes 12 hores"
 
-#: ui/main.qml:370
+#: ui/main.qml:371
 #, kde-format
 msgid "Last 24 hours"
 msgstr "Les últimes 24 hores"
 
-#: ui/main.qml:371
+#: ui/main.qml:372
 #, kde-format
 msgid "Last 48 hours"
 msgstr "Les últimes 48 hores"
 
-#: ui/main.qml:372
+#: ui/main.qml:373
 #, kde-format
 msgid "Last 7 days"
 msgstr "Los últimos 7 díes"
 
-#: ui/main.qml:380
+#: ui/main.qml:381
 #, kde-format
 msgid "Timespan"
 msgstr "Periodu de tiempu"
 
-#: ui/main.qml:381
+#: ui/main.qml:382
 #, kde-format
 msgid "Timespan of data to display"
 msgstr ""
 
-#: ui/main.qml:387
+#: ui/main.qml:388
 #, kde-format
 msgid "Refresh"
 msgstr "Anovar"
 
-#: ui/main.qml:421
+#: ui/main.qml:422
 #, kde-format
 msgid "%1:"
 msgstr "%1:"

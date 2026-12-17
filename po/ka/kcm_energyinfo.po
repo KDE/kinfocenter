@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kinfocenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 16:11+0000\n"
+"POT-Creation-Date: 2026-12-16 19:27+0000\n"
 "PO-Revision-Date: 2026-11-09 10:16+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.10\n"
 
-#: ui/Graph.qml:180
+#: ui/Graph.qml:182
 #, kde-format
 msgctxt "@info:status"
 msgid "No history information for this time span"
@@ -314,77 +314,89 @@ msgctxt "Battery charge percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/main.qml:321
-#, kde-format
-msgctxt "A format string with %1 as the short symbol for Watt"
-msgid "%.0f %1"
-msgstr "%.0f %1"
-
 #: ui/main.qml:322
-#, kde-format
-msgctxt "A format string with %1 as the percentage symbol '%'"
-msgid "%.0f %1"
-msgstr "%.0f %1"
+#, fuzzy, kde-format
+#| msgctxt "Graph axis label: power in Watts"
+#| msgid "%1 W"
+msgctxt "Axis label, %1 is the value, W the short symbol for Watt"
+msgid "%1 W"
+msgstr "%1 ვტ"
 
-#: ui/main.qml:341
+#: ui/main.qml:323
+#, fuzzy, kde-format
+#| msgctxt "%1 is a percentage value"
+#| msgid "%1%"
+msgctxt "Axis label, %1 is the value in percent"
+msgid "%1%"
+msgstr "%1%"
+
+#: ui/main.qml:342
 #, kde-format
 msgid "Charge Percentage"
 msgstr "დატენვის პროცენტულობა"
 
-#: ui/main.qml:351
+#: ui/main.qml:352
 #, kde-format
 msgid "Energy Consumption"
 msgstr "ენერგიის მოხმარება"
 
-#: ui/main.qml:367
+#: ui/main.qml:368
 #, kde-format
 msgid "Last hour"
 msgstr "ბოლო საათი"
 
-#: ui/main.qml:368
+#: ui/main.qml:369
 #, kde-format
 msgid "Last 2 hours"
 msgstr "ბოლო 2 საათი"
 
-#: ui/main.qml:369
+#: ui/main.qml:370
 #, kde-format
 msgid "Last 12 hours"
 msgstr "ბოლო 12 საათი"
 
-#: ui/main.qml:370
+#: ui/main.qml:371
 #, kde-format
 msgid "Last 24 hours"
 msgstr "ბოლო 24 საათში"
 
-#: ui/main.qml:371
+#: ui/main.qml:372
 #, kde-format
 msgid "Last 48 hours"
 msgstr "ბოლო 48 საათში"
 
-#: ui/main.qml:372
+#: ui/main.qml:373
 #, kde-format
 msgid "Last 7 days"
 msgstr "ბოლო 7 დღეში"
 
-#: ui/main.qml:380
+#: ui/main.qml:381
 #, kde-format
 msgid "Timespan"
 msgstr "დრო"
 
-#: ui/main.qml:381
+#: ui/main.qml:382
 #, kde-format
 msgid "Timespan of data to display"
 msgstr "საჩვენებელი დროის შუალედი"
 
-#: ui/main.qml:387
+#: ui/main.qml:388
 #, kde-format
 msgid "Refresh"
 msgstr "განახლება"
 
-#: ui/main.qml:421
+#: ui/main.qml:422
 #, kde-format
 msgid "%1:"
 msgstr "%1:"
+
+#~ msgctxt "A format string with %1 as the short symbol for Watt"
+#~ msgid "%.0f %1"
+#~ msgstr "%.0f %1"
+
+#~ msgctxt "A format string with %1 as the percentage symbol '%'"
+#~ msgid "%.0f %1"
+#~ msgstr "%.0f %1"
 
 #~ msgctxt "%1 is the unit"
 #~ msgid "%1"
@@ -400,10 +412,6 @@ msgstr "%1:"
 
 #~ msgid "Unknown Battery"
 #~ msgstr "უცნობი ელემენტი"
-
-#~ msgctxt "Graph axis label: power in Watts"
-#~ msgid "%1 W"
-#~ msgstr "%1 ვტ"
 
 #~ msgctxt "Graph axis label: percentage"
 #~ msgid "%1%"

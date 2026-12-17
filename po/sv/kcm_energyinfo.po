@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 16:11+0000\n"
+"POT-Creation-Date: 2026-12-16 19:27+0000\n"
 "PO-Revision-Date: 2026-07-05 20:50+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 26.04.2\n"
 
-#: ui/Graph.qml:180
+#: ui/Graph.qml:182
 #, kde-format
 msgctxt "@info:status"
 msgid "No history information for this time span"
@@ -313,77 +313,89 @@ msgctxt "Battery charge percentage"
 msgid "%1%"
 msgstr "%1 %"
 
-#: ui/main.qml:321
-#, kde-format
-msgctxt "A format string with %1 as the short symbol for Watt"
-msgid "%.0f %1"
-msgstr "%.0f %1"
-
 #: ui/main.qml:322
-#, kde-format
-msgctxt "A format string with %1 as the percentage symbol '%'"
-msgid "%.0f %1"
-msgstr "%.0f %1"
+#, fuzzy, kde-format
+#| msgctxt "Graph axis label: power in Watts"
+#| msgid "%1 W"
+msgctxt "Axis label, %1 is the value, W the short symbol for Watt"
+msgid "%1 W"
+msgstr "%1 W"
 
-#: ui/main.qml:341
+#: ui/main.qml:323
+#, fuzzy, kde-format
+#| msgctxt "%1 is a percentage value"
+#| msgid "%1%"
+msgctxt "Axis label, %1 is the value in percent"
+msgid "%1%"
+msgstr "%1 %"
+
+#: ui/main.qml:342
 #, kde-format
 msgid "Charge Percentage"
 msgstr "Laddningsprocent"
 
-#: ui/main.qml:351
+#: ui/main.qml:352
 #, kde-format
 msgid "Energy Consumption"
 msgstr "Energiförbrukning"
 
-#: ui/main.qml:367
+#: ui/main.qml:368
 #, kde-format
 msgid "Last hour"
 msgstr "Senaste timmen"
 
-#: ui/main.qml:368
+#: ui/main.qml:369
 #, kde-format
 msgid "Last 2 hours"
 msgstr "Senaste två timmarna"
 
-#: ui/main.qml:369
+#: ui/main.qml:370
 #, kde-format
 msgid "Last 12 hours"
 msgstr "Senaste 12 timmarna"
 
-#: ui/main.qml:370
+#: ui/main.qml:371
 #, kde-format
 msgid "Last 24 hours"
 msgstr "Senaste 24 timmarna"
 
-#: ui/main.qml:371
+#: ui/main.qml:372
 #, kde-format
 msgid "Last 48 hours"
 msgstr "Senaste 48 timmarna"
 
-#: ui/main.qml:372
+#: ui/main.qml:373
 #, kde-format
 msgid "Last 7 days"
 msgstr "Senaste 7 dagarna"
 
-#: ui/main.qml:380
+#: ui/main.qml:381
 #, kde-format
 msgid "Timespan"
 msgstr "Tidsintervall"
 
-#: ui/main.qml:381
+#: ui/main.qml:382
 #, kde-format
 msgid "Timespan of data to display"
 msgstr "Tidsintervall för data att visa"
 
-#: ui/main.qml:387
+#: ui/main.qml:388
 #, kde-format
 msgid "Refresh"
 msgstr "Uppdatera"
 
-#: ui/main.qml:421
+#: ui/main.qml:422
 #, kde-format
 msgid "%1:"
 msgstr "%1:"
+
+#~ msgctxt "A format string with %1 as the short symbol for Watt"
+#~ msgid "%.0f %1"
+#~ msgstr "%.0f %1"
+
+#~ msgctxt "A format string with %1 as the percentage symbol '%'"
+#~ msgid "%.0f %1"
+#~ msgstr "%.0f %1"
 
 #, fuzzy
 #~| msgid "%1:"
@@ -404,10 +416,6 @@ msgstr "%1:"
 
 #~ msgid "Unknown Battery"
 #~ msgstr "Okänt batteri"
-
-#~ msgctxt "Graph axis label: power in Watts"
-#~ msgid "%1 W"
-#~ msgstr "%1 W"
 
 #~ msgctxt "Graph axis label: percentage"
 #~ msgid "%1%"
