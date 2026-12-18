@@ -9,16 +9,16 @@ msgstr ""
 "Project-Id-Version: kcm_energyinfo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 19:27+0000\n"
-"PO-Revision-Date: 2026-07-02 08:10+0300\n"
+"PO-Revision-Date: 2026-12-17 09:10+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: ui/Graph.qml:182
 #, kde-format
@@ -317,17 +317,13 @@ msgid "%1%"
 msgstr "%1%"
 
 #: ui/main.qml:322
-#, fuzzy, kde-format
-#| msgctxt "Graph axis label: power in Watts"
-#| msgid "%1 W"
+#, kde-format
 msgctxt "Axis label, %1 is the value, W the short symbol for Watt"
 msgid "%1 W"
 msgstr "%1 ואט"
 
 #: ui/main.qml:323
-#, fuzzy, kde-format
-#| msgctxt "%1 is a percentage value"
-#| msgid "%1%"
+#, kde-format
 msgctxt "Axis label, %1 is the value in percent"
 msgid "%1%"
 msgstr "%1%"
