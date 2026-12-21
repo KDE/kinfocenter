@@ -316,12 +316,10 @@ msgstr "%1%"
 #, kde-format
 msgctxt "Axis label, %1 is the value, W the short symbol for Watt"
 msgid "%1 W"
-msgstr ""
+msgstr "%1 Vt"
 
 #: ui/main.qml:323
-#, fuzzy, kde-format
-#| msgctxt "%1 is a percentage value"
-#| msgid "%1%"
+#, kde-format
 msgctxt "Axis label, %1 is the value in percent"
 msgid "%1%"
 msgstr "%1%"
