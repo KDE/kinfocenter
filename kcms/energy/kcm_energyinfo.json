@@ -53,6 +53,7 @@
         "Description[tr]": "Enerji Tüketimi İstatistikleri",
         "Description[ug]": "ئېنېرگىيە سەرپىيات ئىستاتىستىكىسى",
         "Description[uk]": "Статистика споживання електроенергії",
+        "Description[uz]": "Energiya isteʼmoli statistikasi",
         "Description[vi]": "Thống kê tiêu thụ năng lượng",
         "Description[zh_CN]": "电量消耗统计信息",
         "Description[zh_TW]": "能源消耗統計",
@@ -113,6 +114,7 @@
         "Name[tr]": "Enerji",
         "Name[ug]": "قۇۋۋىتى",
         "Name[uk]": "Живлення",
+        "Name[uz]": "Energiya",
         "Name[vi]": "Năng lượng",
         "Name[zh_CN]": "电量",
         "Name[zh_TW]": "電量"
@@ -164,6 +166,7 @@
     "X-KDE-Keywords[tr]": "pil,batarya,enerji,istatistik,geçmiş,güç,kayıt",
     "X-KDE-Keywords[ug]": "Battery,Energy,Statistics,History,Power,توكدان,باتارېيە,ئېنېرگىيە,ئىستاتىستىكا,تارىخ,توك مەنبە,كۈچ",
     "X-KDE-Keywords[uk]": "Battery,Energy,Statistics,History,Power,акумулятор,енергія,статистика,журнал,живлення,споживання,енергоспоживання",
+    "X-KDE-Keywords[uz]": "Batareya,Energiya,Statistika,Tarix,Quvvat",
     "X-KDE-Keywords[vi]": "Battery,Energy,Statistics,History,Power,Pin,Năng lượng,Thống kê,Lịch sử,Nguồn điện",
     "X-KDE-Keywords[zh_CN]": "Battery,Energy,Statistics,History,Power,dianchi,dianliang,dianneng,nengyuan,tongji,lishi,dianyuan,电池,电量,电能,能源,统计,历史,电源",
     "X-KDE-Keywords[zh_TW]": "電池,能源,電力,能量,統計數據,歷史紀錄",

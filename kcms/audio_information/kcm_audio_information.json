@@ -47,6 +47,7 @@
         "Description[tr]": "Ses Aygıtı Bilgisi",
         "Description[ug]": "ئاۋاز ئۈسكۈنىسىنىڭ ئۇچۇرى",
         "Description[uk]": "Відомості щодо звукових пристроїв",
+        "Description[uz]": "Ovoz qurilmasi maʼlumotlari",
         "Description[zh_CN]": "音频设备信息",
         "Description[zh_TW]": "音訊裝置資訊",
         "Icon": "audio-card",
@@ -95,6 +96,7 @@
         "Name[tr]": "Ses",
         "Name[ug]": "ئۈن",
         "Name[uk]": "Звук",
+        "Name[uz]": "Audio",
         "Name[zh_CN]": "音频",
         "Name[zh_TW]": "音訊"
     },
@@ -142,6 +144,7 @@
     "X-KDE-Keywords[tr]": "pipewire,ses,pulseaudio,pactl",
     "X-KDE-Keywords[ug]": "Pipewire,Audio,PulseAudio,pactl,ئاۋاز,ئاۋاز ئۈنۈمى,ئۈن",
     "X-KDE-Keywords[uk]": "Pipewire,Audio,PulseAudio,pactl,звук,аудіо,пульсаудіо,пайпваєр",
+    "X-KDE-Keywords[uz]": "Pipewire,Audio,ovoz,PulseAudio,pactl",
     "X-KDE-Keywords[zh_CN]": "Pipewire,Audio,PulseAudio,pactl,yinpin,maichong,音频,脉冲",
     "X-KDE-Keywords[zh_TW]": "音訊,音效,聲音"
 }

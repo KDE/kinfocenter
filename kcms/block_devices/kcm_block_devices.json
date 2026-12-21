@@ -47,6 +47,7 @@
         "Description[tr]": "Blok Aygıtlar",
         "Description[ug]": "بۆلەك ئۈسكۈنە",
         "Description[uk]": "Блокові пристрої",
+        "Description[uz]": "Blok qurilmalari (disklar)",
         "Description[zh_CN]": "块设备",
         "Description[zh_TW]": "區塊裝置",
         "Icon": "drive-multidisk",
@@ -95,6 +96,7 @@
         "Name[tr]": "Blok Aygıtları",
         "Name[ug]": "بۆلەك ئۈسكۈنە",
         "Name[uk]": "Блокові пристрої",
+        "Name[uz]": "Blok qurilmalari (disklar)",
         "Name[zh_CN]": "块设备",
         "Name[zh_TW]": "區塊裝置"
     },
@@ -141,6 +143,7 @@
     "X-KDE-Keywords[tr]": "lsblk,blok aygıtı,bölüntü,bölüm,disk,sürücü,hdd,ssd,nvme",
     "X-KDE-Keywords[ug]": "lsblk,block device,partition,disk,drive,hdd,ssd,nvme,بۆلەك ئۈسكۈنە,رايون,دىسكا,قوزغاتقۇچ,ساقلىغۇچ,قاتتىق دىسكا,مۇقىم قاتتىق دىسكا",
     "X-KDE-Keywords[uk]": "lsblk,block device,partition,disk,drive,hdd,ssd,nvme,блоковий,пристрій,розділ,диск,вінчестер",
+    "X-KDE-Keywords[uz]": "lsblk,blok qurilmasi,bölim,disk,drayv,hdd,ssd,nvme",
     "X-KDE-Keywords[zh_CN]": "lsblk,block device,partition,disk,drive,hdd,ssd,nvme,kuaishebei,fenqu,cipan,qudongqi,yingpan,gutaiyingpan,块设备,分区,磁盘,驱动器,硬盘,固态硬盘",
     "X-KDE-Keywords[zh_TW]": "分割區,硬碟,磁碟,區塊裝置"
 }

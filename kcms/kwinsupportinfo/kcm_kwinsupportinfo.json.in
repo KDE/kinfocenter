@@ -50,6 +50,7 @@
         "Description[tr]": "KWin Destek Bilgisi",
         "Description[ug]": "KWin قوللاش ئۇچۇرى",
         "Description[uk]": "Дані щодо підтримки KWin",
+        "Description[uz]": "KWin qöllab-quvvatlaş maʼlumotlari",
         "Description[vi]": "Thông tin hỗ trợ KWin",
         "Description[zh_CN]": "KWin 支持信息",
         "Description[zh_TW]": "KWin 支援資訊",
@@ -103,6 +104,7 @@
         "Name[tr]": "Pencere Yöneticisi",
         "Name[ug]": "كۆزنەك باشقۇرغۇچ",
         "Name[uk]": "Керування вікнами",
+        "Name[uz]": "Oyna boşqaruvçisi",
         "Name[vi]": "Trình quản lí cửa sổ",
         "Name[zh_CN]": "窗口管理器",
         "Name[zh_TW]": "視窗管理員"
@@ -141,6 +143,7 @@
     "X-KDE-Keywords[sv]": "dxdiag,kwin",
     "X-KDE-Keywords[tr]": "dxdiag,kwin",
     "X-KDE-Keywords[uk]": "dxdiag,kwin,деіксдіаг,квін",
+    "X-KDE-Keywords[uz]": "dxdiag,kwin,oyna boşqaruvçisi",
     "X-KDE-Keywords[zh_CN]": "dxdiag,kwin,directx,directxzhenduangongju,zhenduangongju,DirectX 诊断工具,诊断工具",
     "X-KDE-Keywords[zh_TW]": "dxdiag,kwin"
 }

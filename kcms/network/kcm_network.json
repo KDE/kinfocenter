@@ -53,6 +53,7 @@
         "Description[tr]": "Ağ Arayüzleri Bilgisi",
         "Description[ug]": "تور ئارايۈز ئۇچۇرى",
         "Description[uk]": "Інформація щодо інтерфейсів мережі",
+        "Description[uz]": "Tarmoq interfeysi maʼlumotlari",
         "Description[vi]": "Thông tin giao diện mạng",
         "Description[zh_CN]": "网络接口信息",
         "Description[zh_TW]": "網路介面資訊",
@@ -194,6 +195,7 @@
     "X-KDE-Keywords[tr]": "ağ,nic,ip,ip adresi,mac,inet,eth,wlan,wifi,wi-fi",
     "X-KDE-Keywords[ug]": "network,nic,ip,ip address,mac,inet,eth,wlan,wifi,تور,ئادرېس,دائىرىلىك تور,سىمسىز تور,تور سىمى",
     "X-KDE-Keywords[uk]": "network,nic,ip,ip address,mac,inet,eth,wlan,wifi,мережа,адреса,мак,інтернет,езернет,вайфай",
+    "X-KDE-Keywords[uz]": "tarmoq,nic,ip,ip manzil,mac,inet,eth,wlan,wifi",
     "X-KDE-Keywords[zh_CN]": "network,nic,ip,ip address,mac,inet,eth,wlan,wifi,wangluo,wangka,wangluojiemian,IP dizhi,dizhi,juyuwang,yitaiwang,wuxianwangluo,网络,网卡,网络界面,IP 地址,地址,局域网,以太网,无线网络",
     "X-KDE-Keywords[zh_TW]": "網路,NIC,IP 位址,MAC 位址,乙太網路,以太,網絡"
 }
