@@ -389,11 +389,3 @@ msgstr "Oppdater"
 #, kde-format
 msgid "%1:"
 msgstr "%1:"
-
-#~ msgctxt "A format string with %1 as the short symbol for Watt"
-#~ msgid "%.0f %1"
-#~ msgstr "%.0f %1"
-
-#~ msgctxt "A format string with %1 as the percentage symbol '%'"
-#~ msgid "%.0f %1"
-#~ msgstr "%.0f %1"
