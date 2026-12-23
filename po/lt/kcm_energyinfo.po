@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: trunk-kf 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 19:27+0000\n"
-"PO-Revision-Date: 2026-12-07 15:10+0200\n"
+"PO-Revision-Date: 2026-12-22 00:40+0200\n"
 "Last-Translator: Moo\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -321,12 +321,10 @@ msgstr "%1%"
 #, kde-format
 msgctxt "Axis label, %1 is the value, W the short symbol for Watt"
 msgid "%1 W"
-msgstr ""
+msgstr "%1 W"
 
 #: ui/main.qml:323
-#, fuzzy, kde-format
-#| msgctxt "%1 is a percentage value"
-#| msgid "%1%"
+#, kde-format
 msgctxt "Axis label, %1 is the value in percent"
 msgid "%1%"
 msgstr "%1%"
