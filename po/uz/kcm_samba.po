@@ -51,7 +51,7 @@ msgstr "Yöl:"
 #, kde-format
 msgctxt "@label labels a samba url or path"
 msgid "Shared at:"
-msgstr "Ulaşilgan vaqti:"
+msgstr "Ulaşilgan manzil:"
 
 #: ui/ShareListItem.qml:69
 #, kde-kuit-format

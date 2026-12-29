@@ -159,7 +159,9 @@ msgctxt "@info:tooltip, referring to system memory or RAM"
 msgid ""
 "Some memory is reserved for use by the kernel or system hardware such as "
 "integrated graphics memory."
-msgstr "Xotiraning bir qismi yadro yoki apparat vositalari uçun ajratilgan."
+msgstr ""
+"Xotiraning bir qismi yadro yoki tizim apparat vositalari, masalan, "
+"integratsiyalaşgan grafika xotirasi uçun ajratilgan."
 
 #: MemoryEntry.cpp:166
 #, kde-format
@@ -169,7 +171,9 @@ msgid ""
 "some memory is reserved for use by the kernel or system hardware, such as "
 "integrated graphics memory."
 msgstr ""
-"Işlatilişi mumkin bölgan xotira miqdori körsatilganidan kamroq bölişi mumkin."
+"Işlatilişi mumkin bölgan xotira miqdori körsatilganidan kamroq bölişi "
+"mumkin, çunki xotiraning bir qismi yadro yoki tizim apparat vositalari, "
+"masalan, integratsiyalaşgan grafika xotirasi uçun ajratilgan."
 
 #: MemoryEntry.cpp:175
 #, kde-format
@@ -199,7 +203,7 @@ msgctxt ""
 "@label %1 is the distro name, %2 is the version, %3 is the 'build' which "
 "should be a number, or 'rolling'"
 msgid "%1 %2 Build: %3"
-msgstr "%1 %2 Yiğiş: %3"
+msgstr "%1 %2 Yığma: %3"
 
 #: PlasmaEntry.cpp:15
 #, kde-format
@@ -240,7 +244,7 @@ msgstr "Körsatiş"
 #, kde-format
 msgctxt "@title:group"
 msgid "Software"
-msgstr "Dasturiy (Software)"
+msgstr "Dasturiy taʼminot"
 
 #: ui/main.qml:214
 #, kde-format
