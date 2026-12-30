@@ -203,7 +203,7 @@ msgctxt ""
 "@label %1 is the distro name, %2 is the version, %3 is the 'build' which "
 "should be a number, or 'rolling'"
 msgid "%1 %2 Build: %3"
-msgstr "%1 %2 Yığma: %3"
+msgstr "%1 %2 Yiğma: %3"
 
 #: PlasmaEntry.cpp:15
 #, kde-format
