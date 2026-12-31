@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kinfocenter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 19:27+0000\n"
-"PO-Revision-Date: 2026-12-20 10:32+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -296,7 +296,7 @@ msgstr "Austiņu baterija"
 #: ui/main.qml:248
 #, kde-format
 msgid "Headset Battery"
-msgstr "Austiņu baterija"
+msgstr "Austiņu ar mikrofonu baterija"
 
 #: ui/main.qml:249
 #, kde-format
@@ -396,14 +396,11 @@ msgstr "%1:"
 #~ msgstr "%.0f %1"
 
 #, fuzzy
-#~| msgid "%1:"
 #~ msgctxt "%1 is the unit"
 #~ msgid "%1"
 #~ msgstr "%1:"
 
 #, fuzzy
-#~| msgctxt "%1 is a percentage value"
-#~| msgid "%1%"
 #~ msgctxt "this is a format string, equivalent to '%'"
 #~ msgid " %%"
 #~ msgstr "%1 %"
