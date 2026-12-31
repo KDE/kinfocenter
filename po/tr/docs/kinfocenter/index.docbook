@@ -98,7 +98,7 @@
 
 <para
 >Bu sonraki bölüm, bilgi merkezinin kullanımının ayrıntılarını verir. Bireysel modüller hakkında bilgi için lütfen <link linkend="module"
->Varsayılan &infocenter; Modülleri</link
+>Öntanımlı &infocenter; Modülleri</link
 >’ne bakın. </para>
 
 <sect1 id="information-center-starting">
@@ -265,7 +265,7 @@
 
 <chapter id="module">
 <title
->Varsayılan &infocenter; Modülleri</title>
+>Öntanımlı &infocenter; Modülleri</title>
 
 <!--****************************************-->
 
@@ -342,7 +342,7 @@
 >Bu pencere bir üst ve alt bölüme ayrılmıştır</para>
 
 <para
->Üst bölüm size toplam fiziksel belleği, toplam boş fiziksel belleği, paylaşılan belleği ve ara belleğe alınan belleği gösterir.</para>
+>Üst bölüm size toplam fiziksel belleği, toplam boş fiziksel belleği, paylaşılan belleği ve arabelleğe alınan belleği gösterir.</para>
 
 <para
 >Dört değerin tümü, toplam bayt sayısı ve megabayt sayısı olarak temsil edilir (1 megabayt = 1.000.000 bayttan biraz fazla)</para>
@@ -445,7 +445,7 @@
 ></listitem>
 </itemizedlist>
 <para
->Varsayılan ekran, yalnızca ilgili aygıtları gösterirken tümünü daraltır. Lütfen aygıt listesinde gösterilen aygıtların bilgisayarınızdaki tüm aygıtlar olmadığını, yalnızca &solid; aracılığıyla algılanan aygıtlar olduğunu unutmayın.</para>
+>Öntanımlı ekran, yalnızca ilgili aygıtları gösterirken tümünü daraltır. Lütfen aygıt listesinde gösterilen aygıtların bilgisayarınızdaki tüm aygıtlar olmadığını, yalnızca &solid; aracılığıyla algılanan aygıtlar olduğunu unutmayın.</para>
 <para
 >Aygıt görüntüleyicisi, aşağıdaki aygıtları gösterebilir:</para>
 <itemizedlist>
